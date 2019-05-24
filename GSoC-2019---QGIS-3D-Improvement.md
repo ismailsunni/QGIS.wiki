@@ -15,7 +15,7 @@ Wiki Page for [GSoC 2019 - QGIS 3D Improvement](https://summerofcode.withgoogle.
 QGIS 3D Improvement: On Screen Navigation, Bookmarks, Rendering Point Feature as Billboard, and Measuring Tool
 ## Idea
 QGIS 3D is a great feature that has been introduced in QGIS 3.0 in 2018. It is still missing some features that are needed or can be helpful for the user though. In this project, I will work on 4 improvements to fill that missing features:
-1. On Screen Navigation
+1. On Screen Navigation [GitHub Issue](https://github.com/ismailsunni/QGIS/issues/1)
 
     Currently, we can control the 3D map view by using some shortcuts and mouse. The idea is adding new tool in the 3D map view to control the view by using an on screen button. It will help new user to navigate or control. The features of the on screen navigation are:
    - Zoom control (in and out)
