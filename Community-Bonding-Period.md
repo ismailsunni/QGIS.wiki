@@ -3,7 +3,7 @@ In the community bonding period this is what I have done:
 - [x]  _Request writing access to the OSGeo wiki, you need it to edit all info related to your project_       
   > Done.
 - [x] _Get to know your mentors, establish with them a way of communication, that can be video call, chat, email, etc. You are supposed to communicate regularly and often with your mentors._
-  > Done. We meet virtually twice in the community bonding period.
+  > Done. We meet virtually twice in the community bonding period. We also chat with messaging for some quick questions or issues. For the coding period, we will meet twice a week (Monday and Thursday).
 - [x] Familiarize with the community practices and processes: how does the community communicate? Where is the source code published? How does the bug tracker work? 
    > The community use mailing list for most of the discussion. Source code is in [the Github repository](https://github.com/qgis/qgis). The bug tracker is moved from Red mine to Github lately.
 - [x] Introduce yourself and your project in SOC mailing list as well as the mailing list used by your software community, and start a public dialogue to gather feedback and refine your project accordingly.
