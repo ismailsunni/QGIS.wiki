@@ -22,20 +22,20 @@ Wiki Page for [GSoC 2019 - QGIS 3D Improvement](https://summerofcode.withgoogle.
 
 # Weekly Report
 
-| Week | Period | Activity | Page | 
+| Week | Period | Plan | Real | 
 |------|--------|----------|------|
 | Week 0 | 6 May - 26 May 2019 |  Community Bonding Period | [Community Bonding Period](https://github.com/ismailsunni/QGIS/wiki/Community-Bonding-Period) |
-| Week 1 |  May - 2 Jun 2019 | |
-| Week 2 | 3 Jun - 9 Jun 2019 | |
-| Week 3 | 10 Jun - 16 Jun 2019 | |
-| Week 4 | 19 Jun - 23 Jun 2019 | |
-| Week 5 | 24 Jun - 30 Jun 2019 | |
-| Week 6 | 1 Jul - 7 Jul 2019 | |
-| Week 7 | 8 Jul - 14 Jul 2019 | |
-| Week 8 | 15 Jul - 21 Jul 2019 | |
-| Week 9 | 22 Jul - 28 Jul 2019 | |
-| Week 10 | 29 Jul - 4 Aug 2019 | |
-| Week 11 | 5 Aug - 11 Aug 2019 | |
-| Week 12 | 12 Aug - 18 Aug 2019 | |
-| Week 13 | 19 Aug - 25 Aug 2019 | |
+| Week 1 |  May - 2 Jun 2019 | **On-Screen Navigation** <br> Implementation <br> Testing |
+| Week 2 | 3 Jun - 9 Jun 2019 | **On-Screen Navigation**<br>Testing<br>Polish and merging process<br>Documentation |
+| Week 3 | 10 Jun - 16 Jun 2019 | **Measuring tool** <br> Implementation <br> Testing |
+| Week 4 | 19 Jun - 23 Jun 2019 | **Measuring tool**<br>Testing<br>Polish and merging process<br>Documentation |
+| Week 5 | 24 Jun - 30 Jun 2019 | **Billboard** <br> Creating proof of concept |
+| Week 6 | 1 Jul - 7 Jul 2019 | **Billboard** <br>  Implementation <br> Testing |
+| Week 7 | 8 Jul - 14 Jul 2019 | _No coding week (exam)_|
+| Week 8 | 15 Jul - 21 Jul 2019 | **Billboard**<br>Testing<br>Polish and merging process<br>Documentation |
+| Week 9 | 22 Jul - 28 Jul 2019 | **Billboard**<br>Testing<br>Polish and merging process<br>Documentation |
+| Week 10 | 29 Jul - 4 Aug 2019 | **Bookmark** <br>  Implementation <br> Testing |
+| Week 11 | 5 Aug - 11 Aug 2019 | **Bookmark**<br>Testing<br>Polish and merging process<br>Documentation |
+| Week 12 | 12 Aug - 18 Aug 2019 | **Generic** <br>Testing and documentation |
+| Week 13 | 19 Aug - 25 Aug 2019 | **Generic** <br>Polish the works |
 
