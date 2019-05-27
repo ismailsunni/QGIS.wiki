@@ -22,6 +22,7 @@ Here some checklist that I have done in the community bonding period:
 - [x] Familiarize with the community practices and processes: how does the community communicate? Where is the source code published? How does the bug tracker work? 
 - [x] Introduce yourself and your project in SOC mailing list as well as the mailing list used by your software community, and start a public dialogue to gather feedback and refine your project accordingly.
 - [x] Redefine your project with more detailed weekly milestones, with the help of your mentors and the feedback of the community, embedding the 3 evaluation periods in your timetable, adding more details, figuring out potential issues, etc.
+  > We agree to follow the original timeline that we put in the proposal.
 - [x] Become familiar with the developer manuals
 - [x] Study material relevant for your project
 - [x] Install the developer environment and get ready to start coding
