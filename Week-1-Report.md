@@ -1,7 +1,7 @@
 # GSoC 3D Improvement Week 1 Report
 
-### Period
-27 May 2019 - 2 June 2019
+### Detail
+- Period: 27 May 2019 - 2 June 2019
 
 ## Report
 1. What did I complete this week?
@@ -30,3 +30,4 @@
 ## References
 * [1] https://github.com/ismailsunni/qt3d-hello-world
 * [2] https://github.com/ismailsunni/QGIS/tree/on-screen-navigation
+* [3] Project Wiki: https://github.com/ismailsunni/QGIS/wiki/GSoC-2019---QGIS-3D-Improvement 
