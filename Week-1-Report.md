@@ -1,4 +1,4 @@
-# GSoC 3D Improvement Week 1 Report
+# GSoC QGIS 3D Improvement Week 1 Report
 
 ### Detail
 - Period: 27 May 2019 - 2 June 2019
