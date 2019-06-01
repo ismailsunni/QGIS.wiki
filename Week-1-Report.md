@@ -7,7 +7,7 @@
 1. What did I complete this week?
    * Trying to implement floating widget above Q3DWindow --> Not possible
    * Decide with the mentors to implement it as a normal widget next to the Q3DWindow
-   * Implement the navigation widget with the functionality (zoom in/out, tilt up/down, rotating)
+   * Implement the navigation widget and add the functionality (zoom in/out, tilt up/down, rotating)
      ![QGIS 3D Navigation Widget](https://i.imgur.com/CBhu4PT.jpg)
    * Add the button to show and hide the widget (still using random icon)
 
