@@ -25,7 +25,7 @@ Wiki Page for [GSoC 2019 - QGIS 3D Improvement](https://summerofcode.withgoogle.
 | Week | Period | Plan | Report | 
 |------|--------|----------|------|
 | 0 | 6 May - 26 May 2019 |  Community Bonding Period | [Community Bonding Period](https://github.com/ismailsunni/QGIS/wiki/Community-Bonding-Period) |
-| 1 |  May - 2 Jun 2019 | **On-Screen Navigation** <br> Implementation <br> Testing |
+| 1 |  May - 2 Jun 2019 | **On-Screen Navigation** <br> Implementation <br> Testing | [Week 1 Report](https://github.com/ismailsunni/QGIS/wiki/Week-1-Report) | 
 | 2 | 3 Jun - 9 Jun 2019 | **On-Screen Navigation**<br>Testing<br>Polish and merging process<br>Documentation |
 | 3 | 10 Jun - 16 Jun 2019 | **Measuring tool** <br> Implementation <br> Testing |
 | 4 | 19 Jun - 23 Jun 2019 | **Measuring tool**<br>Testing<br>Polish and merging process<br>Documentation |
