@@ -1,6 +1,6 @@
 # GSoC QGIS 3D Improvement Week 2 Report
 ### Detail
-Period: 27 May 2019 - 2 June 2019
+Period: 3 June 2019 - 9 June 2019
 
 ## Report
 1. What did I complete this week?
