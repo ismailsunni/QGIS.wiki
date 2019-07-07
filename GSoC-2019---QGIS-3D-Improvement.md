@@ -12,7 +12,7 @@ Wiki Page for [GSoC 2019 - QGIS 3D Improvement](https://summerofcode.withgoogle.
 # Project Overview
 * [3D Map On-Screen Navigation](https://github.com/ismailsunni/QGIS/issues/1)
 * [3D Measuring Tool](https://github.com/ismailsunni/QGIS/issues/2)
-* Rendering Point Feature as A Billboard
+* [3D Rendering Point Feature as A Billboard](https://github.com/ismailsunni/QGIS/issues/3)
 * 3D Bookmark
 
 # Proposal
