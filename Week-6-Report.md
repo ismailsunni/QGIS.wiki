@@ -7,6 +7,7 @@ Period: 1 July 2019 - 7 July 2019
    - Addressing PR's review for the 3D measuring tool (only a few things) [2]
    - Play around with Qt3D Experiment with Billboard from Martin [4]
    - Create a mockup for the billboard options and its issue [5]
+   - Not so related to the billboard feature, I fix a very small bug in 3D layer style dialog [6]
 2. What am I going to achieve for next week?
    - Add UI for the billboard options
    - Port the billboard from Martin's experiment repo to QGIS
@@ -25,3 +26,4 @@ Period: 1 July 2019 - 7 July 2019
 - [3] Project Wiki: https://github.com/ismailsunni/QGIS/wiki/GSoC-2019---QGIS-3D-Improvement
 - [4] https://github.com/wonder-sk/qt3d-experiments/tree/master/billboards
 - [5] https://github.com/ismailsunni/QGIS/issues/3
+- [6] https://github.com/qgis/QGIS/pull/30588
