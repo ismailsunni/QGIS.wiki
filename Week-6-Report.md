@@ -18,7 +18,7 @@ Period: 1 July 2019 - 7 July 2019
    - Branch in my repo [1] and the PR [2] for the 3D measurement tool 
 5. Misc
    - I have an exam and the unexpected deadline for thesis proposal this week so that I couldn't manage to do a lot of stuff. I have talked with my mentors about it and I requested to skip the 2nd weekly meeting. 
-   - On the 6th week, I supposed to have an exam (or any assignments deadline in my study). It turns out the busiest period is from the mid of 5th week until mid of the 6th week. I will have more free time in the 6th week, unlike my proposal.
+   - On the 7th week, I supposed to have an exam (or any assignments deadline in my study). It turns out the busiest period is from the mid of 6th week until mid of the 7th week. I will have more free time in the 6th week, unlike my proposal.
 
 ## References
 - [1] https://github.com/ismailsunni/QGIS/tree/measurement-tool
