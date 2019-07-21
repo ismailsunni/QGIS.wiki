@@ -32,7 +32,7 @@ Wiki Page for [GSoC 2019 - QGIS 3D Improvement](https://summerofcode.withgoogle.
 | **5** | **Evaluation 1 <br>24 Jun - 30 Jun 2019** | **Billboard** <br> Creating proof of concept | [Week 5 Report](https://github.com/ismailsunni/QGIS/wiki/Week-5-Report)|
 | 6 | 1 Jul - 7 Jul 2019 | **Billboard** <br>  Implementation <br> Testing | [Week 6 Report](https://github.com/ismailsunni/QGIS/wiki/Week-6-Report) |
 | 7 | 8 Jul - 14 Jul 2019 | _No coding week (exam)_| [Week 7 Report](https://github.com/ismailsunni/QGIS/wiki/Week-7-Report) |
-| 8 | 15 Jul - 21 Jul 2019 | **Billboard**<br>Testing<br>Polish and merging process<br>Documentation |
+| 8 | 15 Jul - 21 Jul 2019 | **Billboard**<br>Testing<br>Polish and merging process<br>Documentation | [Week 8 Report](https://github.com/ismailsunni/QGIS/wiki/Week-8-Report) |
 | **9** | **Evaluation 2 <br>22 Jul - 28 Jul 2019** | **Billboard**<br>Testing<br>Polish and merging process<br>Documentation |
 | 10 | 29 Jul - 4 Aug 2019 | **Bookmark** <br>  Implementation <br> Testing |
 | 11 | 5 Aug - 11 Aug 2019 | **Bookmark**<br>Testing<br>Polish and merging process<br>Documentation |
