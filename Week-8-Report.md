@@ -1,0 +1,24 @@
+# GSoC QGIS 3D Improvement Week 8 Report
+### Detail
+Period: 15 July 2019 - 21 July 2019
+
+## Report
+1. What did I complete this week?
+   - Porting Billboard functionality from my experimental repo[4] to QGIS codebase[1]. Success with a static image, and currently polishing with default symbol.
+   Sample result can be watched at https://youtu.be/Dxsu0ZaDd0k and https://youtu.be/32Tv7y07vXg
+2. What am I going to achieve for next week?
+   - Make the billboard shows symbol from user
+   - Polishing
+3. Is there any blocking issue?
+   - N/A
+4. Code
+   - Branch for billboard feature [1]
+   - Repo for QT C++ billboard [4]
+5. Misc
+   - N/A
+
+## References
+- [1] https://github.com/ismailsunni/QGIS/tree/billboard
+- [2] https://github.com/qgis/QGIS/pull/30299
+- [3] Project Wiki: https://github.com/ismailsunni/QGIS/wiki/GSoC-2019---QGIS-3D-Improvement
+- [4] https://github.com/ismailsunni/qt3d-custom-shader
