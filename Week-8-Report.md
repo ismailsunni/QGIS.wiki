@@ -5,8 +5,9 @@ Period: 15 July 2019 - 21 July 2019
 ## Report
 1. What did I complete this week?
    - Porting Billboard functionality from my experimental repo[4] to QGIS codebase[1]. Success with a static image, and currently polishing with default symbol.
-   Sample result can be watched at https://youtu.be/Dxsu0ZaDd0k and https://youtu.be/32Tv7y07vXg
+   Sample result can be watched below (click and it will play in YouTube):
    [![QGIS 3D Billboard Rendering with Succes Kid (static)](http://img.youtube.com/vi/Dxsu0ZaDd0k/0.jpg)](http://www.youtube.com/watch?v=Dxsu0ZaDd0k "QGIS 3D Billboard Rendering with Succes Kid (static) - Click here to watch")
+   [![QGIS 3D Billboard Rendering with Default QgsSymbol](http://img.youtube.com/vi/32Tv7y07vXg/0.jpg)](http://www.youtube.com/watch?v=32Tv7y07vXg "QGIS 3D Billboard Rendering with Default QgsSymbol - Click here to watch")
 2. What am I going to achieve for next week?
    - Make the billboard shows symbol from user
    - Polishing
