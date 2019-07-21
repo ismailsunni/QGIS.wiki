@@ -11,6 +11,7 @@ Period: 15 July 2019 - 21 July 2019
 2. What am I going to achieve for next week?
    - Make the billboard shows symbol from user
    - Polishing
+   - Fill 2nd evaluation
 3. Is there any blocking issue?
    - It seems, adding an image (not from a file) to the texture is not straight forward.
 4. Code
