@@ -4,6 +4,7 @@ Period: 30 July 2019 - 4 August 2019
 
 ## Report
 1. What did I complete this week?
+   - Adding QgsSymbolButton for the UI (thanks to Nyall for the help)
    - Implementing billboard from the user input. It's still in progress. Only work once, perhaps missing signal handling. Currently debugging it.
 2. What am I going to achieve for next week?
    - Solve using a symbol from QgsSymbolButton
