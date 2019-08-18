@@ -12,6 +12,7 @@ Period: 12 August 2019 - 18 August 2019
    - Add `selected` symbol for the billboard. It's showing a black-symbol, not yellow-symbol like a normal selected one.
    - Save the billboard symbol to the project.
    - Fix flipped billboard
+   - Video about this progress: [https://youtu.be/QZr16uq8Pco](https://youtu.be/QZr16uq8Pco)
 2. What am I going to achieve for next week?
    - Addressing black selected symbol
    - Address size symbol issue
