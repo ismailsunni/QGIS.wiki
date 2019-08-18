@@ -11,10 +11,11 @@ Period: 12 August 2019 - 18 August 2019
    - Save the billboard symbol as a symbol attribute (previously using serialization)
    - Add `selected` symbol for the billboard. It's showing a black-symbol, not yellow-symbol like a normal selected one.
    - Save the billboard symbol to the project.
+   - Fix flipped billboard
 2. What am I going to achieve for next week?
    - Addressing black selected symbol
-   - Address flipped symbol in the billboard
    - Address size symbol issue
+   - Finalize and submit PR
    - Write final report
 3. Is there any blocking issue?
    - N/A
