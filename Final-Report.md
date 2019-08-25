@@ -1,11 +1,11 @@
 # QGIS 3D Improvement: On-Screen Navigation, Bookmarks, Rendering Point Feature as Billboard, and Measuring Tool
 
 ## Google Summer of Code 2019
-* Student - Ismail Sunni
-* Mentor 1 - Martin Dobias
-* Mentor 2 - Peter Petrik
-* Organization - OSGeo, QGIS
-* Developer Community - QGIS Developers
+* Student - [Ismail Sunni](https://github.com/ismailsunni/)
+* Mentor 1 - [Martin Dobias](https://github.com/wonder-sk)
+* Mentor 2 - [Peter Petrik](https://github.com/PeterPetrik)
+* Organization - [OSGeo](http://www.osgeo.org/), [QGIS](https://qgis.org/)
+* Developer Community - [QGIS Developers](https://lists.osgeo.org/pipermail/qgis-developer/)
 
 ## Abstract
 QGIS 3D is a great feature that has been introduced in QGIS 3.0 in 2018. It is still missing some features that are needed or can be helpful for the user though. In this project, I will work on 4 improvements to fill that missing features:
