@@ -10,7 +10,7 @@
 ## Abstract
 QGIS 3D is a great feature that has been introduced in QGIS 3.0 in 2018. It is still missing some features that are needed or can be helpful for the user though. In this project, I will work on 4 improvements to fill that missing features:
 
-- On Screen Navigation: help the user to navigate the 3D view
+- On-Screen Navigation: help the user to navigate the 3D view
 - Measuring Tool: measure distance in 3D view
 - Rendering Point Feature as Billboard: show a point feature as a billboard (use case: show icon location and point cloud rendering)
 - Bookmarks: help the user to save a 3D view and/or go back to a saved 3D view
@@ -30,4 +30,5 @@ QGIS 3D is a great feature that has been introduced in QGIS 3.0 in 2018. It is s
 
 ## Future opportunities
 * Adding z-value difference for the measuring tool between 2 consecutive points
-* Additional features for billboar
+* Add data-driven support for a symbol that is used in the billboard rendering
+* Add a vertical line from the feature to the 
