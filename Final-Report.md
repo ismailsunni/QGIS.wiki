@@ -26,7 +26,8 @@ QGIS 3D is a great feature that has been introduced in QGIS 3.0 in 2018. It is s
   ![3D On-Screen Navigation](https://github.com/ismailsunni/GSoC-2019/raw/master/img/3d_on-screen_navigation.jpg)
 * 3D Measurement Tool to measure distance in the 3D Map View is added. It is merged to the code base and will be released in QGIS 3.10.
   ![3D Measurement Tool](https://github.com/ismailsunni/GSoC-2019/raw/master/img/3d_measurement_tool.jpg)
-* ALMOST MERGED billboard
+* 3D Point Rendering as A Billboard is added that gives the option to render a point a billboard. The billboard can be set with a symbol from QGIS (including SVG).
+  The PR reviewed by QGIS core committers, ready to be merged in upcoming days
   ![Billboard](https://github.com/ismailsunni/GSoC-2019/raw/master/img/3d_billboard_rendering_for_points.jpg)
 
 ## Work to be done
