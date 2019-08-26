@@ -45,6 +45,7 @@ QGIS 3D is a great feature that has been introduced in QGIS 3.0 in 2018. It is s
   * [3D Rendering Point as A Billboard](https://www.youtube.com/watch?v=_iCPqcXWxk0)
 
 ## Links
+* [Full Proposal](https://storage.googleapis.com/summerofcode-prod.appspot.com/gsoc/core_project/doc/4641479446757376_1554708416_IsmailSunniProposalGSoC2019-QGIS3D-v02.pdf?Expires=1566805605&GoogleAccessId=summerofcode-prod%40appspot.gserviceaccount.com&Signature=IMrvL5XH9UUQGQQhhBcceNou9j%2FCm6BrJLeWx3XVPmxLTdXp8uExt%2FFGEGomd8a0TVEx%2FEdX5zJp7H5QjvqMWzfJnIhup76p%2BMc2GzUchJ1Y6roxCu3tWe3ScakYCxX6fg2151opInlmUbrwL18cktLVhBrMN1n4JdcgSgQmq0b8ZtgqaF1hVF%2B%2FQKhsPT8YyWdG%2BO89YchZ6XvV1zLK9PHbV357UPo0Qh5h4Wdi6DV19DCoOyswKmRHIDNasu%2BQuFpTfPUWNWjcEaXV5Y5Y9ZE7yrAwqpCnHsMxKfjwmGRg7jQjedmM%2BgRZyYnLDqd4riNG7AP8H1osDLuGB4VUuA%3D%3D)
 * [This GSoC Project Wiki](https://github.com/ismailsunni/QGIS/wiki/GSoC-2019---QGIS-3D-Improvement)
 * [My Fork for QGIS for this GSoC](https://github.com/ismailsunni/qgis)
 * [Learning Qt3D - Navigation](https://github.com/ismailsunni/qt3d-hello-world)
