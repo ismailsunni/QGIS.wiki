@@ -2,8 +2,9 @@
 
 ## Google Summer of Code 2019
 * Student - [Ismail Sunni](https://github.com/ismailsunni/)
-* Mentor 1 - [Martin Dobias](https://github.com/wonder-sk)
-* Mentor 2 - [Peter Petrik](https://github.com/PeterPetrik)
+* Mentors:
+  * Mentor 1 - [Martin Dobias](https://github.com/wonder-sk)
+  * Mentor 2 - [Peter Petrik](https://github.com/PeterPetrik)
 * Organization - [OSGeo](http://www.osgeo.org/), [QGIS](https://qgis.org/)
 * Developer Community - [QGIS Developers](https://lists.osgeo.org/pipermail/qgis-developer/)
 
