@@ -47,12 +47,14 @@ QGIS 3D is a great feature that has been introduced in QGIS 3.0 in 2018. It is s
 ## Links
 * [This GSoC Project Wiki](https://github.com/ismailsunni/QGIS/wiki/GSoC-2019---QGIS-3D-Improvement)
 * [Project Overview](https://summerofcode.withgoogle.com/projects/#5265985207009280)
-* [My Fork for QGIS for this GSoC](https://github.com/ismailsunni/qgis)
-* [Learning Qt3D - Navigation](https://github.com/ismailsunni/qt3d-hello-world)
-* [Learning Qt3D with Custom Shader](https://github.com/ismailsunni/qt3d-custom-shader)
 * [More Casual Final Report](https://ismailsunni.github.io/GSoC-2019/)
-* [PR for On-Screen Navigation](https://github.com/qgis/QGIS/pull/30105)
-* [PR for 3D Measurement Tool](https://github.com/qgis/QGIS/pull/30299)
-* [PR for Rendering Point as A Billboard](https://github.com/qgis/QGIS/pull/31308)
-* [Bug fix: Always enable 3d model material for non 3D model shape.](https://github.com/qgis/QGIS/pull/30588)
-* [Bug fix: Set ambient to not transparent for measurement line.](https://github.com/qgis/QGIS/pull/31388)
+* Repositories
+  * [My Fork for QGIS for this GSoC](https://github.com/ismailsunni/qgis)
+  * [Learning Qt3D - Navigation](https://github.com/ismailsunni/qt3d-hello-world)
+  * [Learning Qt3D with Custom Shader](https://github.com/ismailsunni/qt3d-custom-shader)
+* Pull Requests:
+  * [PR for On-Screen Navigation](https://github.com/qgis/QGIS/pull/30105)
+  * [PR for 3D Measurement Tool](https://github.com/qgis/QGIS/pull/30299)
+  * [PR for Rendering Point as A Billboard](https://github.com/qgis/QGIS/pull/31308)
+  * [Bug fix: Always enable 3d model material for non 3D model shape.](https://github.com/qgis/QGIS/pull/30588)
+  * [Bug fix: Set ambient to not transparent for measurement line.](https://github.com/qgis/QGIS/pull/31388)
