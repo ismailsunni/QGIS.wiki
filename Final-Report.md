@@ -21,14 +21,32 @@ QGIS 3D is a great feature that has been introduced in QGIS 3.0 in 2018. It is s
 * There is no billboard rendering support for a point in 3D.
 * There is no bookmark feature to save a specific scene in the 3D map view. There is only reset view which set the view from the top.
 
-
-## Changes through this project
-* On-Screen navigation is added with these features: zoom in and out, pan, rotate with a compas-like widget, tilt up and down. It will be released in QGIS 3.10.
-* 3D Measurement Tool is added to QGIS 3.10.
+## Added Value of GSoC Project
+* On-Screen navigation for 3D Map View is added with these features: zoom in and out, pan, rotate with a compas-like widget, tilt up and down. It is merged to the code base and will be released in QGIS 3.10.
+  ![3D On-Screen Navigation](https://github.com/ismailsunni/GSoC-2019/raw/master/img/3d_on-screen_navigation.jpg)
+* 3D Measurement Tool to measure distance in the 3D Map View is added. It is merged to the code base and will be released in QGIS 3.10.
+  ![3D Measurement Tool](https://github.com/ismailsunni/GSoC-2019/raw/master/img/3d_measurement_tool.jpg)
 * ALMOST MERGED billboard
-* All featured can be used in QGIS master by building it from source (following [this step](https://github.com/qgis/QGIS/blob/master/INSTALL)) or in the incoming QGIS 3.10 release
+  ![Billboard](https://github.com/ismailsunni/GSoC-2019/raw/master/img/3d_billboard_rendering_for_points.jpg)
 
-## Future opportunities
-* Adding z-value difference for the measuring tool between 2 consecutive points
-* Add data-driven support for a symbol that is used in the billboard rendering
-* Add a vertical line from the feature to the 
+## Work to be done
+* 3D Map View bookmarks is not implemented in this project duration due to time constraint since the billboard rendering implementation needs more time than the initial expectation.
+* Extra feature for 3D On-Screen Navigation: Make it as a floating widget, but it will need to add another dependency if implemented with QtQuick or extra work if implemented with manual rendering in the 3D map scene
+* Extra feature for 3D Measurement Tool: Show the Z-value difference between two consecutive points
+* Extra feature for 3D Billboard Rendering for Point:
+  * Add data-driven symbol support: It needs multi-texture rendering, currently it only supports one texture.
+  * Add a vertical line from the feature to the billboard
+
+## How to use the features
+* All merged featured can be used in QGIS master by building it from source (following [this step](https://github.com/qgis/QGIS/blob/master/INSTALL)) or in the incoming QGIS 3.10 release
+* Video about how to use it:
+  * [3D On-Screen Navigation](https://www.youtube.com/watch?v=jp197BEymks)
+  * [3D Measurement Tool](https://www.youtube.com/watch?v=gW0xu595HKA)
+  * [3D Rendering Point as A Billboard](https://www.youtube.com/watch?v=_iCPqcXWxk0)
+
+## Links
+* [https://github.com/ismailsunni/QGIS/wiki/GSoC-2019---QGIS-3D-Improvement](This GSoC Project Wiki)
+* [https://github.com/ismailsunni/qgis](My Fork for QGIS for this GSoC)
+* [https://github.com/ismailsunni/qt3d-hello-world](Learning Qt3D - Navigation)
+* [Learning Qt3D with Custom Shader](https://github.com/ismailsunni/qt3d-custom-shader)
+* [More Casual Final Report](https://ismailsunni.github.io/GSoC-2019/)
