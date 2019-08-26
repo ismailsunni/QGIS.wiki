@@ -45,8 +45,13 @@ QGIS 3D is a great feature that has been introduced in QGIS 3.0 in 2018. It is s
   * [3D Rendering Point as A Billboard](https://www.youtube.com/watch?v=_iCPqcXWxk0)
 
 ## Links
-* [https://github.com/ismailsunni/QGIS/wiki/GSoC-2019---QGIS-3D-Improvement](This GSoC Project Wiki)
-* [https://github.com/ismailsunni/qgis](My Fork for QGIS for this GSoC)
-* [https://github.com/ismailsunni/qt3d-hello-world](Learning Qt3D - Navigation)
+* [This GSoC Project Wiki](https://github.com/ismailsunni/QGIS/wiki/GSoC-2019---QGIS-3D-Improvement)
+* [My Fork for QGIS for this GSoC](https://github.com/ismailsunni/qgis)
+* [Learning Qt3D - Navigation](https://github.com/ismailsunni/qt3d-hello-world)
 * [Learning Qt3D with Custom Shader](https://github.com/ismailsunni/qt3d-custom-shader)
 * [More Casual Final Report](https://ismailsunni.github.io/GSoC-2019/)
+* [PR for On-Screen Navigation](https://github.com/qgis/QGIS/pull/30105)
+* [PR for 3D Measurement Tool](https://github.com/qgis/QGIS/pull/30299)
+* [PR for Rendering Point as A Billboard](https://github.com/qgis/QGIS/pull/31308)
+* [Bug fix: Always enable 3d model material for non 3D model shape.](https://github.com/qgis/QGIS/pull/30588)
+* [Bug fix: Set ambient to not transparent for measurement line.](https://github.com/qgis/QGIS/pull/31388)
